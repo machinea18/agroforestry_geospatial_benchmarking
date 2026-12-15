@@ -20,6 +20,8 @@ The following code exists:
 
 Contains Ordnance Survey data © Crown Copyright 2007, Licence number 100017572.
 
+Due to licensing requirements and privacy concerns of land owners/managers, we cannot make all of the raw data utilised in our analysis publicly available. If you are interested in more information relating to the raw data or to reproduce our analysis please contact the first-author Arina Machine (am1355(at)leicester.ac.uk) and she will query data transfer and licensing.
+
 References:
 - Hunter, F., Ditchburn, B., Burns, N., Strong, C., 2025. NCEA: National Trees Outside Woodland Map - SD04102. The Research Agency of the Forestry Commission.
 - Liu, S., Brandt, M., Nord-Larsen, T., Chave, J., Reiner, F., Lang, N., Tong, X., Ciais, P., Igel, C., Pascual, A., Guerra-Hernandez, J., Li, S., Mugabowindekwe, M., Saatchi, S., Yue, Y., Chen, Z., Fensholt, R., 2023. The overlooked contribution of trees outside forests to tree cover and woody biomass across Europe. Science Advances 9, eadh4097. https://doi.org/10.1126/sciadv.adh4097
