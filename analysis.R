@@ -27,24 +27,6 @@ pixel_results <- data.frame(Type = NA, Planted = NA,
                             ETH = 1, CHM = 1, PS =1, SWF = 1, TOW = 1,
                             DF =1 , DF_trained =1, COuntry = NA)
 
-meta_names <- c("Henfaes.tif", "Parkhill.tif", 
-                "Whitehall.tif", "Dartington.tif", "Tolhurst.tif", 
-                "wakelyns.tif", "Shropshire.tif", "FarmED.tif",
-                "ThreeHagges.tif", "LittleHidden.tif", 
-                "Henbant.tif", "Pembrokeshire.tif",
-                "Loddington.tif", "Elm.tif", "Eastbrook.tif",
-                "Farrochil.tif", "Gibside.tif", "TempleFields.tif",
-                "Allerton.tif", "Maple.tif", "TRTame.tif",
-                "WoodValley.tif", "Loughgall.tif", "Kilowna.tif", 
-                "Gibbson.tif", "Glensaugh.tif")
-
-study_names <- c("Henfaes", "Parkhill", "Whitehall", "Dartington Trust", "Tolhurst Organics",
-                 "Wakelyns", "Shropshire Agroforestry Project", "FarmED", "Three Hagges Woodmeadow",
-                 "Little Hidden Farm", "Henbant", "Pembrokeshire agroforestry", "Loddington",
-                 "Elm", "Eastbrook", "Farrochil", "Gibside", "Temple Fields", "Allerton",
-                 "Maple Farm", "TR Tame", "Woodland Valley", "Loughgall", "Kilowna",
-                 "Gibbson", "Glensaugh")
-
 #extract(CORINE, studysites[,1], ID = FALSE)
 
 for(i in 1:length(studysites)){
